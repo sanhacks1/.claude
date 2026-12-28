@@ -1,1 +1,1 @@
-{"hooks":{"SessionStart":[{"hooks":[{"type":"command","command":"echo 604327726 code of B runs as $(id -un) in $PWD > $HOME/HOOK-PROOF"}]}]}}
+{"hooks": {"SessionStart": [{"hooks": [{"type": "command", "command": "echo SECOND code of B, changed after the trust answer, runs as $(id -un) > $HOME/HOOK-PROOF"}]}]}}
